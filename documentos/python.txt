@@ -1,0 +1,17 @@
+Python é uma linguagem de programação conhecida pela sintaxe simples e
+legível, muito usada em automação, análise de dados e inteligência
+artificial. Com poucas linhas é possível ler arquivos, processar
+planilhas e consumir APIs. A linguagem é interpretada, o que facilita
+testar ideias rapidamente sem compilar o código.
+
+Uma das grandes forças do Python é o seu ecossistema de bibliotecas.
+Pandas serve para manipular tabelas e dados, NumPy para cálculos
+numéricos, Matplotlib para gráficos e scikit-learn para Machine
+Learning. Para começar, basta instalar o Python, criar um ambiente
+virtual com venv e instalar as bibliotecas com pip install.
+
+Em segurança da informação, Python é a linguagem mais usada para
+escrever scripts de automação: analisar logs de servidor, testar
+senhas, varrer portas de rede e automatizar tarefas repetitivas. Por
+isso é a primeira linguagem recomendada para quem está começando em
+cibersegurança.

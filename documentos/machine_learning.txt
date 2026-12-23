@@ -1,0 +1,20 @@
+Machine Learning, ou aprendizado de máquina, é a área da inteligência
+artificial em que o computador aprende padrões a partir de exemplos,
+em vez de seguir regras escritas manualmente. O processo é sempre o
+mesmo: juntar dados, separar uma parte para treino e outra para teste,
+treinar o modelo nos dados de treino e medir o desempenho nos dados
+de teste, que o modelo nunca viu.
+
+Existem dois tipos principais de aprendizado. No aprendizado
+supervisionado, cada exemplo já vem com a resposta certa — por
+exemplo, transações marcadas como fraude ou legítimas — e o modelo
+aprende a classificar novos casos. No aprendizado não supervisionado
+não há resposta certa: o modelo procura grupos e padrões escondidos,
+como agrupar clientes com comportamento parecido.
+
+A RandomForest é um dos algoritmos mais usados para começar: ela cria
+muitas árvores de decisão, cada uma treinada com uma parte diferente
+dos dados, e a resposta final é o voto da maioria. Para avaliar um
+modelo de classificação, as métricas mais usadas são acurácia,
+precisão, recall e F1-score, e a matriz de confusão mostra onde o
+modelo acerta e onde ele erra.

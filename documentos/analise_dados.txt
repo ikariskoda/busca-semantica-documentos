@@ -1,0 +1,19 @@
+Análise de dados é o processo de transformar dados brutos em
+informações úteis para tomar decisões. O trabalho geralmente segue
+quatro passos: coletar os dados, limpar (remover duplicados, corrigir
+erros e preencher valores ausentes), explorar (calcular médias,
+totais, distribuições e procurar padrões) e comunicar os resultados
+com tabelas e gráficos.
+
+Em Python, a biblioteca Pandas é a ferramenta central da análise de
+dados: ela lê arquivos CSV e planilhas, filtra linhas, agrupa valores
+e calcula estatísticas com poucas linhas de código. O Matplotlib cria
+gráficos de barras, linhas e pizza para mostrar tendências. Uma
+análise exploratória típica responde perguntas como qual produto vende
+mais, qual região tem maior receita e como as vendas variam por mês.
+
+Visualização de dados é tão importante quanto o cálculo: um gráfico
+bem feito mostra em segundos um padrão que levaria minutos para
+entender numa tabela. Bons gráficos têm título claro, eixos
+identificados e apenas a informação necessária, sem enfeites que
+confundem quem está lendo.

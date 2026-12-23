@@ -1,0 +1,19 @@
+Linux é um sistema operacional livre e de código aberto, usado em
+servidores, celulares Android e na maioria da infraestrutura da
+internet. Diferente do Windows, ele é organizado em distribuições,
+como Ubuntu, Debian e Arch Linux, que combinam o núcleo do sistema
+com programas e ferramentas escolhidas por cada comunidade.
+
+No terminal do Linux, os comandos básicos resolvem quase tudo: ls
+lista arquivos, cd muda de diretório, cp copia, mv move ou renomeia,
+rm remove, cat mostra o conteúdo de um arquivo e grep busca texto
+dentro de arquivos. O comando man mostra o manual de qualquer outro
+comando, e o pipe | conecta a saída de um comando à entrada do
+próximo, permitindo combinar ferramentas pequenas em tarefas grandes.
+
+Permissões são um dos pontos mais importantes do Linux. Cada arquivo
+tem um dono, um grupo e três permissões — leitura, escrita e execução
+— para dono, grupo e outros usuários. O comando chmod muda essas
+permissões, e o sudo executa um comando com privilégios de
+administrador. O systemd gerencia os serviços do sistema, e o
+journalctl mostra os logs.

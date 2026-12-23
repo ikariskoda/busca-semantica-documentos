@@ -1,0 +1,17 @@
+Uma rede de computadores conecta dispositivos para que eles troquem
+dados entre si. Cada dispositivo recebe um endereço IP, que funciona
+como o endereço de uma casa: é ele que permite localizar quem envia e
+quem recebe cada pacote de dados. O DNS traduz nomes como
+google.com para endereços IP, para que ninguém precise decorar números.
+
+O protocolo TCP/IP é a base da internet. O TCP divide os dados em
+pacotes, garante que cheguem na ordem certa e pede reenvio quando
+algum pacote se perde. Já o UDP é mais rápido, mas não garante entrega
+— por isso é usado em vídeo e jogos, onde perder um pedaço não é tão
+grave quanto atrasar tudo.
+
+Para diagnosticar problemas de rede, os comandos mais usados são ping,
+que testa se um endereço responde; traceroute, que mostra o caminho
+que os pacotes percorrem; e nslookup ou dig, que consultam o DNS. Um
+firewall controla quais conexões entram e saem, bloqueando portas e
+endereços que não deveriam ter acesso.

@@ -1,0 +1,18 @@
+Segurança da informação é a área que protege dados e sistemas contra
+acessos não autorizados, vazamentos e ataques. Os três pilares são
+confidencialidade (só quem tem permissão vê os dados), integridade
+(os dados não são alterados sem autorização) e disponibilidade (os
+sistemas continuam funcionando quando são necessários).
+
+Senhas fracas continuam sendo uma das maiores portas de entrada para
+ataques. Uma boa senha é longa, única para cada serviço e guardada em
+um gerenciador de senhas. A autenticação em dois fatores adiciona uma
+segunda camada: mesmo que alguém descubra a senha, ainda precisa do
+código do celular ou do aplicativo autenticador.
+
+Entre os ataques mais comuns estão o phishing, e-mail falso que tenta
+roubar credenciais; a força bruta, que testa milhares de senhas até
+acertar; e o ransomware, que criptografa os arquivos da vítima e cobra
+resgate. Ferramentas como Nmap, para mapear redes, e Wireshark, para
+analisar pacotes, são usadas tanto por profissionais de defesa quanto
+por quem está aprendendo a área.

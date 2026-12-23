@@ -1,0 +1,19 @@
+Git é um sistema de controle de versão: ele registra o histórico de
+mudanças de um projeto, permitindo voltar a versões antigas,
+comparar alterações e trabalhar em equipe sem sobrescrever o trabalho
+dos outros. Cada mudança vira um commit, com uma mensagem explicando
+o que foi feito. O GitHub é um site que hospeda repositórios Git e
+adiciona colaboração, revisão de código e portfólio público.
+
+Os comandos mais usados no dia a dia são git clone, que baixa um
+repositório; git add, que prepara arquivos para o commit; git commit,
+que grava a mudança no histórico; git push, que envia os commits para
+o GitHub; e git pull, que baixa as mudanças dos outros. Branches são
+ramificações do projeto: cada pessoa trabalha na sua branch e depois
+junta tudo com um merge ou um pull request.
+
+Um bom portfólio no GitHub vale mais que um currículo para quem está
+começando: recrutadores conseguem ver o código de verdade, os
+projetos feitos e a frequência de contribuições. Por isso cada
+repositório deve ter um README explicando o que o projeto faz, como
+rodar e quais foram os resultados.
